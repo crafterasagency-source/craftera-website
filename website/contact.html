@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Craftera</title>
+  <meta name="description" content="Contact Craftera to discuss your next project. Send us a message or reach out via email or social media.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><img src="assets/images/logo-dark.png" alt="Craftera logo"></a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Hero -->
+  <header class="hero" style="background-image: none; background-color: var(--colour-bg-alt);">
+    <div class="hero-content">
+      <h1>Let’s Craft Together</h1>
+      <p>We’d love to hear about your project. Drop us a line and let’s start creating.</p>
+    </div>
+  </header>
+
+  <!-- Contact Form Section -->
+  <section class="contact-section">
+    <div class="container contact-grid">
+      <div class="contact-form-wrapper">
+        <h2>Send us a message</h2>
+        <form action="mailto:crafterasagency@gmail.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="project">Project Type</label>
+            <select id="project" name="project">
+              <option value="Video Editing">Video Editing & Motion Graphics</option>
+              <option value="Full Production">Full Video Production</option>
+              <option value="Content Package">Content Package</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h2>Reach us directly</h2>
+        <p>If you prefer, contact us via email or our social channels:</p>
+        <ul>
+          <li>Email: <a href="mailto:crafterasagency@gmail.com">crafterasagency@gmail.com</a></li>
+          <li>Instagram: <a href="https://www.instagram.com/craftera_agency?igsh=a2V6bGNhZzlzdTRh&utm_source=qr" target="_blank">@craftera_agency</a></li>
+          <li>Facebook: <a href="https://www.facebook.com/share/1BEJcFeRAg/?mibextid=wwXIfr" target="_blank">Craftera on Facebook</a></li>
+        </ul>
+        <p>We aim to respond within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Craftera</h4>
+        <p>Crafting content for the new era.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="social-links">
+          <li><a href="mailto:crafterasagency@gmail.com">Email us</a></li>
+          <li><a href="https://www.instagram.com/craftera_agency?igsh=a2V6bGNhZzlzdTRh&utm_source=qr" target="_blank">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1BEJcFeRAg/?mibextid=wwXIfr" target="_blank">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Craftera. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
